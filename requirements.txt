@@ -1,0 +1,8 @@
+aiohttp>=3.9
+aiomysql>=0.2
+pycryptodome>=3.20
+pymysql>=1.1
+google-genai>=1.0
+python-dotenv>=1.0
+Pillow>=10.0
+pillow-heif>=0.16
